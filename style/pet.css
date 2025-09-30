@@ -1,0 +1,43 @@
+.primeira{
+    margin: auto;
+    background-color: silver;
+    border-radius: 15px;
+    height: 300px;
+    width: 80%;
+    text-align: center;
+}
+img{
+    width: 200px;/* Largura da imagem */
+    height: 250px; /* Altura da imagem */
+}
+.menu{
+    margin: auto;
+    width: 80%;
+    padding: 10px;
+    background-color: red;
+    border-radius: 15px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 30px;
+}
+.corpo{
+    background-color: red;
+    margin: auto;
+    height: 20px;
+    width: 80%;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    margin-bottom: ;
+}
+.rodape{
+    background-color: red;
+    margin: auto;
+    height: 20px;
+    width: 80%;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}

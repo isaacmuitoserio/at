@@ -1,0 +1,61 @@
+body{ 
+    background-color: lightskyblue;
+    background-image: url("../images/unnamed.PNG");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+}
+.clientes {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+.petroayle {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 115px;
+    color: gold;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+}
+.racao {
+    display: block;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+.borda1 {
+    text-align: center;
+    border: 2px solid black; 
+    margin: 20px auto;
+    padding: 10px;           
+    width: 70%;            
+    border-radius: 10px;
+    background-color: linen;    
+}
+.rodape{
+        background-color: navy;
+    margin: auto;
+    width: 95%;    
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.a {
+    color: rgb(3, 41, 255);
+}
+.borda2{
+      text-align: center;
+    border: 2px solid black; 
+    margin: 20px auto;
+    padding: 10px;           
+    width: 25%;            
+    border-radius: 10px;
+    background-color: rgb(255, 238, 51); 
+}
